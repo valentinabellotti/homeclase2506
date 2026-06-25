@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEX Sim-Racing Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════ -->
+  <header class="navbar" role="banner">
+    <div class="navbar__inner">
+
+      <a href="#" class="navbar__logo" aria-label="APEX — Ir al inicio">APEX</a>
+
+      <nav class="navbar__nav" id="primary-nav" aria-label="Navegación principal">
+        <ul class="navbar__list" role="list">
+          <li><a href="#que-es-apex" class="navbar__link">Qué es Apex</a></li>
+           <li><a href="#evolucion" class="navbar__link">Evolución</a></li>
+          <li><a href="#como-entrenamos" class="navbar__link">Cómo entrenamos</a></li>
+          <li><a href="#cursos" class="navbar__link">Cursos</a></li>
+          <li><a href="#circuitos" class="navbar__link">Circuitos y categorías</a></li>
+          <li><a href="#testimonios" class="navbar__link">Testimonios</a></li>
+          <li><a href="#rendimiento-datos" class="navbar__link">Estadísticas</a></li>
+          <li><a href="#contacto" class="navbar__link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="navbar__hamburger"
+        id="hamburger-btn"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="navbar__hamburger-bar"></span>
+        <span class="navbar__hamburger-bar"></span>
+        <span class="navbar__hamburger-bar"></span>
+      </button>
+
+    </div>
+  </header>
+
+<!-- ═══════════════════════════════════════
+       HERO
+  ════════════════════════════════════════ -->
+  <section class="hero" aria-label="Hero — APEX Sim-Racing Academy">
+
+    <div class="hero__media" aria-hidden="true">
+      <video
+        class="hero__video"
+        src="assets/video/video hero ultimo.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+      ></video>
+      <div class="hero__overlay hero__overlay--dark"></div>
+      <div class="hero__overlay hero__overlay--tint"></div>
+    </div>
+
+    <div class="hero__rule hero__rule--top" aria-hidden="true"></div>
+    <div class="hero__rule hero__rule--left" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow" aria-hidden="true">
+        <span class="hero__eyebrow-dot"></span>
+      </p>
+
+      <h1 class="hero__title">
+        <span class="hero__title-line hero__title-line--1">LA PRÓXIMA VUELTA</span>
+        <span class="hero__title-line hero__title-line--2">EMPIEZA AHORA</span>
+      </h1>
+
+      <p class="hero__subtitle">
+        La próxima generación de pilotos se forma a través de<br class="hero__br" />
+        simulación, telemetría y análisis de rendimiento.
+      </p>
+
+      <a href="#cursos" class="hero__cta" role="button">
+        COMENZAR ENTRENAMIENTO
+      </a>
+    </div>
+
+    <p class="hero__geo" aria-label="Coordenadas: 34 grados sur, 58 grados oeste">
+      34°41'&thinsp;S &nbsp;/&nbsp; 58°27'&thinsp;W
+    </p>
+
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span class="hero__scroll-line"></span>
+    </div>
+
+    <div class="hero__stats" aria-hidden="true">
+      <span class="hero__stats-label">LAP TIME</span>
+      <span class="hero__stats-time">01:32.871</span>
+      <span class="hero__stats-label">SECTOR 1</span>
+      <span class="hero__stats-sector">+0.218</span>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       NEXT SECTION PEEK
+  ════════════════════════════════════════ -->
+  <section class="section-peek" aria-label="Sección siguiente"></section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT — QUÉ ES APEX
+  ════════════════════════════════════════ -->
+  <section class="about" id="que-es-apex" aria-label="Dónde nace el rendimiento">
+
+    <div class="about__track-texture" aria-hidden="true">
+      <img src="assets/img/fondo-blanco.png" alt="" />
+    </div>
+
+    <div class="about__grid">
+
+      <div class="about__image-block">
+        <div class="about__image-frame">
+          <img
+            class="about__image"
+            src="assets/img/IMG SECCION1.png"
+            alt="Piloto en simulador de alta performance APEX"
+            width="680"
+            height="860"
+          />
+        </div>
+        <p class="about__image-label" aria-hidden="true">
+          <span>SIM · RIG · 01</span>
+          <span>Buenos Aires, ARG</span>
+        </p>
+      </div>
+
+      <div class="about__content">
+        <div class="about__watermark" aria-hidden="true">PRECISION</div>
+
+        <p class="about__eyebrow">
+          <span class="about__eyebrow-dot"></span>
+          Sobre la academia
+        </p>
+
+        <h2 class="about__title">DÓNDE NACE EL RENDIMIENTO</h2>
+
+        <p class="about__body">
+          APEX Sim-Racing Academy es un centro de entrenamiento de alto
+          rendimiento orientado a pilotos que buscan una evolución real.
+          Trabajamos con tecnología de simulación profesional, telemetría en
+          tiempo real y metodologías utilizadas en el automovilismo de
+          competición para desarrollar las habilidades técnicas y mental de
+          cada piloto.
+        </p>
+
+        <div class="about__features" role="list">
+
+          <div class="about__feature" role="listitem">
+            <div class="about__feature-stripe" aria-hidden="true"></div>
+            <p class="about__feature-label">SIMULACIÓN</p>
+            <p class="about__feature-desc">
+              Rigs profesionales calibrados a los estándares de la categoría.
+              Hardware de precisión, sin concesiones.
+            </p>
+          </div>
+
+          <div class="about__feature" role="listitem">
+            <div class="about__feature-stripe" aria-hidden="true"></div>
+            <p class="about__feature-label">TELEMETRÍA</p>
+            <p class="about__feature-desc">
+              Análisis de datos en tiempo real por vuelta. Identificamos
+              décimas con lógica de ingeniería de pista.
+            </p>
+          </div>
+
+          <div class="about__feature" role="listitem">
+            <div class="about__feature-stripe" aria-hidden="true"></div>
+            <p class="about__feature-label">PERFORMANCE</p>
+            <p class="about__feature-desc">
+              Programas de desarrollo individualizados que aceleran la curva
+              de aprendizaje del piloto.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section><section class="evolution" id="evolucion">
+    
+  <div class="evolution__sidebar evolution__sidebar--left">
+    <span>SESSION REPORT 01</span>
+  </div>
+  <div class="evolution__sidebar evolution__sidebar--right">
+    <span>BUENOS AIRES, ARG</span>
+  </div>
+ 
+  <div class="evolution__pattern evolution__pattern--top"></div>
+<div class="evolution__pattern evolution__pattern--bottom"></div>
+
+  <div class="evolution__container">
+    
+    <div class="evolution__header">
+      <p class="evolution__eyebrow">
+        <span class="evolution__dot"></span>
+        EVOLUCIÓN APEX
+      </p>
+      
+      <h2 class="evolution__title">
+        NO FORMAMOS JUGADORES,<br>FORMAMOS <span class="evolution__title--stroke">PILOTOS</span>
+      </h2>
+ 
+      <p class="evolution__intro">
+        Cada sesión tiene un objetivo. Cada vuelta genera información. Cada corrección acelera el progreso. Transformamos datos, práctica y experiencia en rendimiento real dentro de pista.
+      </p>
+    </div> <!-- ✅ CIERRE CORRECTO DE evolution__header -->
+ 
+    <div class="evolution__grid">
+      
+      <div class="evolution__col evolution__col--left">
+        <article class="evolution__card">
+          <div class="evolution__image-frame">
+            <img src="assets/img/apex-antes.png" alt="Piloto antes del entrenamiento" class="evolution__image">
+          </div>
+          <div class="evolution__card-footer">
+            <span class="evolution__tag">ANTES DE APEX</span>
+            <span class="evolution__session">SESSION 01</span>
+          </div>
+        </article>
+      </div>
+ 
+      <div class="evolution__col evolution__col--center">
+        <div class="evolution__timeline-axis">
+          <div class="evolution__timeline-fill"></div>
+        </div>
+ 
+        <div class="evolution__step" data-step="1">
+          <div class="evolution__step-bubble">
+            <span class="evolution__step-num">01</span>
+          </div>
+          <span class="evolution__step-name">PRIMERAS VUELTAS</span>
+        </div>
+ 
+        <div class="evolution__step" data-step="2">
+          <div class="evolution__step-bubble">
+            <span class="evolution__step-num">02</span>
+          </div>
+          <span class="evolution__step-name">ANÁLISIS</span>
+        </div>
+ 
+        <div class="evolution__step" data-step="3">
+          <div class="evolution__step-bubble">
+            <span class="evolution__step-num">03</span>
+          </div>
+          <span class="evolution__step-name">CORRECCIÓN</span>
+        </div>
+ 
+        <div class="evolution__step" data-step="4">
+          <div class="evolution__step-bubble">
+            <span class="evolution__step-num">04</span>
+          </div>
+          <span class="evolution__step-name">CONSISTENCIA</span>
+        </div>
+ 
+        <div class="evolution__step" data-step="5">
+          <div class="evolution__step-bubble">
+            <span class="evolution__step-num">05</span>
+          </div>
+          <span class="evolution__step-name">COMPETICIÓN</span>
+        </div>
+      </div>
+ 
+      <div class="evolution__col evolution__col--right">
+        <article class="evolution__card">
+          <div class="evolution__image-frame">
+            <img src="assets/img/apex-despues.png" alt="Piloto después del entrenamiento" class="evolution__image">
+          </div>
+          <div class="evolution__card-footer">
+            <span class="evolution__tag evolution__tag--accent">DESPUÉS DE APEX</span>
+            <span class="evolution__session">SESSION 24</span>
+          </div>
+ 
+          <div class="evolution__telemetry">
+            <div class="evolution__data">
+              <span class="evolution__value">+31%</span>
+              <span class="evolution__label">CONSISTENCIA</span>
+            </div>
+            <div class="evolution__data">
+              <span class="evolution__value">-2.8s</span>
+              <span class="evolution__label">TIEMPO POR VUELTA</span>
+            </div>
+            <div class="evolution__data">
+              <span class="evolution__value">+24%</span>
+              <span class="evolution__label">CONTROL</span>
+            </div>
+          </div>
+        </article>
+      </div>
+ 
+    </div>
+  </div>
+</section>
+ 
+<script>
+  (function() {
+    function runEvolutionTimeline() {
+      const grid = document.querySelector(".evolution__grid");
+      const fillLine = document.querySelector(".evolution__timeline-fill");
+      const steps = document.querySelectorAll(".evolution__step");
+ 
+      if (!grid || !fillLine) return;
+ 
+      function scrollCheck() {
+        const rect = grid.getBoundingClientRect();
+        const gridHeight = grid.offsetHeight;
+        const triggerPoint = window.innerHeight * 0.60;
+ 
+        let delta = triggerPoint - rect.top;
+        let percent = (delta / (gridHeight - 80)) * 100;
+        percent = Math.max(0, Math.min(percent, 100));
+ 
+        fillLine.style.height = percent + "%";
+ 
+        steps.forEach(step => {
+          const stepRect = step.getBoundingClientRect();
+          if (stepRect.top <= triggerPoint) {
+            step.classList.add("is-active");
+          } else {
+            step.classList.remove("is-active");
+          }
+        });
+      }
+ 
+      window.addEventListener("scroll", scrollCheck);
+      window.addEventListener("resize", scrollCheck);
+      scrollCheck();
+    }
+ 
+    function initTelemetryCounters() {
+      const telemetrySection = document.querySelector(".evolution__telemetry");
+      const dataBlocks = document.querySelectorAll(".evolution__data");
+      if (!telemetrySection) return;
+ 
+      const targets = [
+        { value: 31, suffix: "%", prefix: "+", decimals: 0 },
+        { value: 2.8, suffix: "s", prefix: "-", decimals: 1 },
+        { value: 24, suffix: "%", prefix: "+", decimals: 0 }
+      ];
+ 
+      let isVisible = false;
+ 
+      function animateSingleValue(el, index, duration = 1200) {
+        const config = targets[index];
+        if (!config) return;
+ 
+        let startTime = performance.now();
+ 
+        function updateNumber(now) {
+          const elapsed = now - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          const easeProgress = 1 - Math.pow(1 - progress, 3);
+          let current = 0 + (config.value - 0) * easeProgress;
+ 
+          el.textContent = config.prefix + current.toFixed(config.decimals) + config.suffix;
+ 
+          if (progress < 1) {
+            requestAnimationFrame(updateNumber);
+          }
+        }
+        requestAnimationFrame(updateNumber);
+      }
+ 
+      function checkScrollCounters() {
+        const rect = telemetrySection.getBoundingClientRect();
+        const inView = rect.top <= window.innerHeight * 0.9 && rect.bottom >= 0;
+ 
+        if (inView && !isVisible) {
+          isVisible = true;
+          const valueElements = document.querySelectorAll(".evolution__value");
+          valueElements.forEach((el, index) => animateSingleValue(el, index, 1200));
+        } else if (!inView && isVisible) {
+          isVisible = false;
+        }
+      }
+ 
+      dataBlocks.forEach((block, index) => {
+        block.addEventListener("mouseenter", () => {
+          const valueEl = block.querySelector(".evolution__value");
+          if (valueEl) animateSingleValue(valueEl, index, 400);
+        });
+      });
+ 
+      window.addEventListener("scroll", checkScrollCounters);
+      checkScrollCounters();
+    }
+ 
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", () => {
+        runEvolutionTimeline();
+        initTelemetryCounters();
+      });
+    } else {
+      runEvolutionTimeline();
+      initTelemetryCounters();
+    }
+  })();
+</script>
+
+<section class="training-method" id="como-entrenamos">
+  <!-- patrón de fondo (bandera a cuadros) -->
+  <div class="training-method__pattern" aria-hidden="true"></div>
+ 
+  <div class="training-method__container">
+ 
+    <div class="eyebrow">
+      <span class="eyebrow__dot" aria-hidden="true"></span>
+      <span class="eyebrow__text">SISTEMA DE TRABAJO</span>
+    </div>
+ 
+    <h2 class="training-method__title">Cómo entrenamos</h2>
+ 
+    <p class="training-method__desc">
+      Cada sesión combina simulación, análisis de datos y entrenamiento personalizado
+      para mejorar el rendimiento del piloto.
+    </p>
+ 
+    <div class="steps-grid">
+ 
+      <!-- 01 — número fantasma -->
+      <div class="cell cell--n1">
+        <span class="ghost-number">01</span>
+      </div>
+ 
+      <!-- 02 — tarjeta -->
+      <div class="cell cell--c2">
+        <article class="step-card">
+          <div class="step-card__head">
+            <span class="step-card__marks" aria-hidden="true">////</span>
+            <span class="step-card__num">02</span>
+          </div>
+          <h3 class="step-card__title">Analizá</h3>
+          <p class="step-card__desc">Interpretá cada vuelta a través de telemetría y datos de rendimiento.</p>
+        </article>
+      </div>
+ 
+      <!-- 03 — número fantasma -->
+      <div class="cell cell--n3">
+        <span class="ghost-number">03</span>
+      </div>
+ 
+      <!-- 04 — tarjeta -->
+      <div class="cell cell--c4">
+        <article class="step-card">
+          <div class="step-card__head">
+            <span class="step-card__marks" aria-hidden="true">////</span>
+            <span class="step-card__num">04</span>
+          </div>
+          <h3 class="step-card__title">Evolucioná</h3>
+          <p class="step-card__desc">Aplicá los cambios, medí el progreso y llevá tu rendimiento al siguiente nivel.</p>
+        </article>
+      </div>
+ 
+      <!-- 01 — tarjeta -->
+      <div class="cell cell--c1">
+        <article class="step-card">
+          <div class="step-card__head">
+            <span class="step-card__marks" aria-hidden="true">////</span>
+            <span class="step-card__num">01</span>
+          </div>
+          <h3 class="step-card__title">Simulá</h3>
+          <p class="step-card__desc">Entrená en entornos diseñados para replicar las condiciones reales de competición.</p>
+        </article>
+      </div>
+ 
+      <!-- 02 — número fantasma -->
+      <div class="cell cell--n2">
+        <span class="ghost-number">02</span>
+      </div>
+ 
+      <!-- 03 — tarjeta -->
+      <div class="cell cell--c3">
+        <article class="step-card">
+          <div class="step-card__head">
+            <span class="step-card__marks" aria-hidden="true">////</span>
+            <span class="step-card__num">03</span>
+          </div>
+          <h3 class="step-card__title">Ajustá</h3>
+          <p class="step-card__desc">Perfeccioná trazadas, frenadas y puntos de aceleración con precisión.</p>
+        </article>
+      </div>
+ 
+      <!-- 04 — número fantasma -->
+      <div class="cell cell--n4">
+        <span class="ghost-number">04</span>
+      </div>
+ 
+    </div>
+    <!-- /.steps-grid -->
+ 
+  </div>
+</section>
+ 
+
+<section class="courses-section" id="cursos">
+
+    <div class="courses-header">
+        <div class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            <span class="eyebrow__text">PROGRAMAS DE ENTRENAMIENTO</span>
+        </div>
+
+        <h2>NUESTROS CURSOS</h2>
+
+        <p>
+            Cuatro disciplinas, un mismo objetivo:
+            llevar tu rendimiento al límite.
+        </p>
+    </div>
+
+    <div class="courses-grid">
+
+        <!-- CARD 01 -->
+        <div class="course-item">
+
+            <article class="course-card reveal">
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="course-image">
+                            <img src="assets/img/img8.png" alt="">
+                            <div class="overlay"></div>
+                        </div>
+
+                        <div class="course-number">01</div>
+
+                        <div class="course-content">
+                            <h3>SIMULADOR F1</h3>
+                            <span>Open Wheel</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <div class="telemetry"></div>
+
+                        <div class="back-content">
+
+                            <div class="spec">
+                                <span>DURACIÓN</span>
+                                <strong>12 semanas</strong>
+                            </div>
+
+                            <div class="spec">
+                                <span>NIVEL</span>
+                                <strong>Inicial a avanzado</strong>
+                            </div>
+
+                            <div class="spec">
+                                <span>MODALIDAD</span>
+                                <strong>Entrenamiento presencial</strong>
+                            </div>
+
+                            <p>
+                                Programa diseñado para desarrollar técnica,
+                                consistencia y comprensión avanzada del vehículo.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </article>
+
+            <a href="#curso-f1" class="course-link">Ver programa →</a>
+
+        </div>
+
+        <!-- CARD 02 -->
+        <div class="course-item">
+
+            <article class="course-card reveal">
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="course-image">
+                            <img src="assets/img/img9.png" alt="">
+                            <div class="overlay"></div>
+                        </div>
+
+                        <div class="course-number">02</div>
+
+                        <div class="course-content">
+                            <h3>SIMULADOR GT - TC</h3>
+                            <span>Turismo y GT</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <div class="telemetry"></div>
+
+                        <div class="back-content">
+
+                            <div class="spec">
+                                <span>DURACIÓN</span>
+                                <strong>12 semanas</strong>
+                            </div>
+
+                            <div class="spec">
+                                <span>NIVEL</span>
+                                <strong>Intermedio</strong>
+                            </div>
+
+                            <div class="spec">
+                                <span>MODALIDAD</span>
+                                <strong>Presencial</strong>
+                            </div>
+
+                            <p>
+                                Entrenamiento enfocado en vehículos de turismo
+                                y carreras de larga duración.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </article>
+
+            <a href="#curso-gt" class="course-link">Ver programa →</a>
+
+        </div>
+
+        <!-- CARD 03 -->
+        <div class="course-item">
+
+            <article class="course-card reveal">
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="course-image">
+                             <img src="assets/img/img10.png" alt="">
+                            <div class="overlay"></div>
+                        </div>
+
+                        <div class="course-number">03</div>
+
+                        <div class="course-content">
+                            <h3>SIMULADOR RALLY</h3>
+                            <span>Off Road</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <div class="telemetry"></div>
+
+                        <div class="back-content">
+
+                            <div class="spec">
+                                <span>DURACIÓN</span>
+                                <strong>10 semanas</strong>
+                            </div>
+
+                            <div class="spec">
+                                <span>NIVEL</span>
+                                <strong>Todos los niveles</strong>
+                            </div>
+
+                            <div class="spec">
+                                <span>MODALIDAD</span>
+                                <strong>Presencial</strong>
+                            </div>
+
+                            <p>
+                                Control del vehículo, lectura de terreno
+                                y técnicas avanzadas de rally.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </article>
+
+            <a href="#curso-rally" class="course-link">Ver programa →</a>
+
+        </div>
+
+        <!-- CARD 04 -->
+        <div class="course-item">
+
+            <article class="course-card reveal">
+                <div class="card-inner">
+
+                    <div class="card-front">
+
+                        <div class="course-image">
+                            <img src="assets/img/img11.png" alt="">
+                            <div class="overlay"></div>
+                        </div>
+
+                        <div class="course-number">04</div>
+
+                        <div class="course-content">
+                            <h3>SIMULADOR KARTING</h3>
+                            <span>Junior Program</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card-back">
+
+                        <div class="telemetry"></div>
+
+                        <div class="back-content">
+
+                            <div class="spec">
+                                <span>DURACIÓN</span>
+                                <strong>8 semanas</strong>
+                            </div>
+
+                            <div class="spec">
+                                <span>NIVEL</span>
+                                <strong>Junior</strong>
+                            </div>
+
+                            <div class="spec">
+                                <span>MODALIDAD</span>
+                                <strong>Presencial</strong>
+                            </div>
+
+                            <p>
+                                Introducción competitiva al automovilismo
+                                para jóvenes pilotos.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </article>
+
+            <a href="#curso-karting" class="course-link">Ver programa →</a>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="circuits" id="circuitos" aria-label="Circuitos de entrenamiento">
+ 
+  <!-- Fondo fullscreen por circuito -->
+  <div class="circuits__bg" aria-hidden="true">
+    <div class="circuits__bg-img active" style="background-image:url('circuit-monza-bg.jpg')"></div>
+    <div class="circuits__bg-img" style="background-image:url('circuit-spa-bg.jpg')"></div>
+    <div class="circuits__bg-img" style="background-image:url('circuit-silverstone-bg.jpg')"></div>
+    <div class="circuits__bg-img" style="background-image:url('circuit-interlagos-bg.jpg')"></div>
+    <div class="circuits__bg-overlay"></div>
+  </div>
+ 
+  <div class="circuits__container">
+ 
+    <!-- HEADER -->
+    <div class="circuits__header">
+      <div class="circuits__eyebrow">
+        <span class="circuits__eyebrow-square" aria-hidden="true"></span>
+        <span class="circuits__eyebrow-text">Entornos de Competición</span>
+      </div>
+      <h2 class="circuits__title">Entrená en los circuitos<br>más exigentes</h2>
+      <p class="circuits__desc">Entrená en circuitos y categorías que replican los desafíos del automovilismo profesional, desde el karting hasta las competencias de alto rendimiento.</p>
+    </div>
+ 
+    <!-- STAGE -->
+    <div class="circuits__stage">
+ 
+      <!-- Flecha izquierda -->
+      <button class="circuits__arrow circuits__arrow--prev" id="btnPrev" aria-label="Circuito anterior">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <polyline points="20,6 10,16 20,26" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/>
+        </svg>
+      </button>
+ 
+      <!-- Info -->
+      <div class="circuits__info">
+ 
+        <!-- Nombre animado -->
+        <div class="circuits__name-clip" aria-live="polite" aria-atomic="true">
+          <div class="circuits__stripe" aria-hidden="true"></div>
+          <div class="circuits__name-wrap">
+            <h3 class="circuits__name active" data-slide="0">Monza</h3>
+            <h3 class="circuits__name" data-slide="1">Spa</h3>
+            <h3 class="circuits__name" data-slide="2">Silverstone</h3>
+            <h3 class="circuits__name" data-slide="3">Sao Paulo</h3>
+          </div>
+        </div>
+ 
+        <!-- Datos técnicos -->
+        <div class="circuits__data">
+          <p class="circuits__country">/ <strong id="meta-country">Italia</strong></p>
+          <p class="circuits__official" id="meta-official">Autodromo Nazionale Monza</p>
+          <div class="circuits__specs">
+            <p class="circuits__spec-line">/ <span id="spec-length">5.793</span> km</p>
+            <p class="circuits__spec-line">/ <span id="spec-turns">11</span> curvas</p>
+          </div>
+          <p class="circuits__coords"><span id="coord-lat">45°37'N</span> &nbsp;|&nbsp; <span id="coord-lng">09°17'E</span></p>
+        </div>
+ 
+      </div>
+ 
+      <!-- Trazado -->
+      <div class="circuits__track-wrap">
+        <div class="circuits__track-images">
+          <img class="circuits__track-img active" data-track="0" src="assets/img/monza2.png"       alt="Trazado de Monza"/>
+          <img class="circuits__track-img"        data-track="1" src="assets/img/spa3.png" alt="Trazado de Spa-Francorchamps"/>
+          <img class="circuits__track-img"        data-track="2" src="assets/img/silverstone.png" alt="Trazado de Silverstone"/>
+          <img class="circuits__track-img"        data-track="3" src="assets/img/saopaulo2.png"  alt="Trazado de Interlagos"/>
+        </div>
+      </div>
+ 
+      <!-- Flecha derecha -->
+      <button class="circuits__arrow circuits__arrow--next" id="btnNext" aria-label="Circuito siguiente">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <polyline points="12,6 22,16 12,26" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/>
+        </svg>
+      </button>
+ 
+    </div><!-- /.circuits__stage -->
+ 
+    <!-- Indicadores -->
+    <div class="circuits__indicators" role="tablist" aria-label="Seleccionar circuito">
+      <button class="circuits__dot active" role="tab" aria-selected="true"  data-index="0" aria-label="Monza"></button>
+      <button class="circuits__dot"        role="tab" aria-selected="false" data-index="1" aria-label="Spa-Francorchamps"></button>
+      <button class="circuits__dot"        role="tab" aria-selected="false" data-index="2" aria-label="Silverstone"></button>
+      <button class="circuits__dot"        role="tab" aria-selected="false" data-index="3" aria-label="São Paulo"></button>
+    </div>
+ 
+  </div><!-- /.circuits__container -->
+
+  <section class="testimonials" id="testimonios" aria-label="Experiencias Apex">
+
+<div class="testimonials__container">
+
+<!-- Header -->
+<div class="testimonials__header">
+
+  <div class="testimonials__eyebrow">
+    <span class="testimonials__eyebrow-square"></span>
+    <span>Experiencias Apex</span>
+  </div>
+
+  <h2 class="testimonials__title">
+    LO QUE DICEN<br>
+    NUESTROS PILOTOS
+  </h2>
+
+  <p class="testimonials__desc">
+    Cada piloto vive un proceso diferente. Lo que comparten es una misma búsqueda:
+    mejorar, entender el rendimiento y evolucionar vuelta tras vuelta.
+  </p>
+
+</div>
+
+<!-- Carrusel -->
+<div class="testimonials__carousel">
+
+  <!-- Flecha izquierda -->
+  <button
+    class="testimonials__arrow testimonials__arrow--prev"
+    aria-label="Testimonio anterior"
+  >
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+      <polyline
+        points="20,6 10,16 20,26"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="square"
+      />
+    </svg>
+  </button>
+
+  <!-- Track -->
+  <div class="testimonials__viewport">
+
+    <div class="testimonials__track">
+
+      <!-- CARD 1 -->
+      <article class="testimonial-card active" data-index="0">
+
+        <div class="testimonial-card__image-wrap">
+          <img
+            src="assets/img/testimonio1.png"
+            alt="Valentina"
+            class="testimonial-card__image"
+          >
+        </div>
+
+        <div class="testimonial-card__overlay">
+
+          <p class="testimonial-card__quote">
+            “Aprendí a entender cada vuelta desde otro lugar.”
+          </p>
+
+          <div class="testimonial-card__footer">
+
+            <div class="testimonial-card__info">
+              <h3 class="testimonial-card__name">
+                JUAN
+              </h3>
+
+              <p class="testimonial-card__role">
+                Piloto F1
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="testimonial-card" data-index="1">
+
+        <div class="testimonial-card__image-wrap">
+          <img
+            src="assets/img/testimonio2.png"
+            alt="Franco"
+            class="testimonial-card__image"
+          >
+        </div>
+
+        <div class="testimonial-card__overlay">
+
+          <p class="testimonial-card__quote">
+            “La telemetría me permitió encontrar errores que no veía.”
+          </p>
+
+          <div class="testimonial-card__footer">
+
+            <div class="testimonial-card__info">
+              <h3 class="testimonial-card__name">
+                FRANCO
+              </h3>
+
+              <p class="testimonial-card__role">
+                Piloto GT
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="testimonial-card" data-index="2">
+
+        <div class="testimonial-card__image-wrap">
+          <img
+            src="assets/img/testimonio6.png"
+            alt="Simón"
+            class="testimonial-card__image"
+          >
+        </div>
+
+        <div class="testimonial-card__overlay">
+
+         <p class="testimonial-card__quote">
+  “Ahora entiendo dónde pierdo <br class="testimonial-card__break">tiempo y cómo recuperarlo.”
+</p>
+
+          <div class="testimonial-card__footer">
+
+            <div class="testimonial-card__info">
+              <h3 class="testimonial-card__name">
+                SIMÓN
+              </h3>
+
+              <p class="testimonial-card__role">
+                Piloto Rally
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+      <!-- CARD 4 -->
+      <article class="testimonial-card" data-index="3">
+
+        <div class="testimonial-card__image-wrap">
+          <img
+            src="assets/img/testimonio4.png"
+            alt="Tomás"
+            class="testimonial-card__image"
+          >
+        </div>
+
+        <div class="testimonial-card__overlay">
+
+          <p class="testimonial-card__quote">
+            “Cada sesión me ayudó a mejorar mi confianza en pista.”
+          </p>
+
+          <div class="testimonial-card__footer">
+
+            <div class="testimonial-card__info">
+              <h3 class="testimonial-card__name">
+                TOMÁS
+              </h3>
+
+              <p class="testimonial-card__role">
+                Piloto Karting
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+  <!-- Flecha derecha -->
+  <button
+    class="testimonials__arrow testimonials__arrow--next"
+    aria-label="Testimonio siguiente"
+  >
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+      <polyline
+        points="12,6 22,16 12,26"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="square"
+      />
+    </svg>
+  </button>
+
+</div>
+
+<!-- Indicadores -->
+<div class="testimonials__indicators">
+
+  <button
+    class="testimonials__dot active"
+    data-index="0"
+    aria-label="Valentina"
+  ></button>
+
+  <button
+    class="testimonials__dot"
+    data-index="1"
+    aria-label="Franco"
+  ></button>
+
+  <button
+    class="testimonials__dot"
+    data-index="2"
+    aria-label="Simón"
+  ></button>
+
+  <button
+    class="testimonials__dot"
+    data-index="3"
+    aria-label="Tomás"
+  ></button>
+
+</div>
+
+</div>
+
+<section class="stats" id="rendimiento-datos">
+  <div class="stats__container">
+ 
+    <div class="stats__header">
+      <div class="stats__eyebrow">
+        <span class="stats__eyebrow-square"></span>
+        <span class="stats__eyebrow-text">RENDIMIENTO EN DATOS</span>
+      </div>
+ 
+      <h2 class="stats__title">
+        EL RENDIMIENTO<br>
+        TAMBIÉN SE MIDE
+      </h2>
+ 
+      <p class="stats__desc">
+        La mejora de un piloto se construye a partir de la práctica, el análisis
+        y la repetición de cada sesión.
+      </p>
+    </div>
+ 
+    <div class="stats__grid">
+ 
+      <article class="stats__card">
+        <div class="stats__card-top">
+          <span class="stats__stripe" aria-hidden="true"></span>
+          <span class="stats__number" data-count-to="120">+120</span>
+        </div>
+        <span class="stats__label">HORAS</span>
+      </article>
+ 
+      <article class="stats__card">
+        <div class="stats__card-top">
+          <span class="stats__stripe" aria-hidden="true"></span>
+          <span class="stats__number" data-count-to="350">+350</span>
+        </div>
+        <span class="stats__label">LAPS</span>
+      </article>
+ 
+      <article class="stats__card">
+        <div class="stats__card-top">
+          <span class="stats__stripe" aria-hidden="true"></span>
+          <span class="stats__number" data-count-to="25">+25</span>
+        </div>
+        <span class="stats__label">PILOTOS</span>
+      </article>
+ 
+      <article class="stats__card">
+        <div class="stats__card-top">
+          <span class="stats__stripe" aria-hidden="true"></span>
+          <span class="stats__number" data-count-to="5">+5</span>
+        </div>
+        <span class="stats__label">CIRCUITOS</span>
+      </article>
+ 
+    </div>
+  </div>
+<footer class="footer">
+  <div class="footer__container" id="contacto"></div>
+ 
+    <div class="footer__top">
+ 
+      <!-- Marca + coordenadas -->
+      <div class="footer__brand">
+        <a href="#" class="footer__logo">APEX</a>
+        <div class="footer__coords">
+          <p>34°41' S / 58°27' W</p>
+          <p>BUENOS AIRES, ARG</p>
+        </div>
+      </div>
+ 
+      <!-- Columnas -->
+      <div class="footer__columns">
+ 
+        <!-- Navegación -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Navegación</h3>
+          <ul class="footer__list">
+            <li><span class="footer__dash">-</span><a href="#que-es-apex">Qué es Apex</a></li>
+            <li><span class="footer__dash">-</span><a href="#evolucion">Evolución</a></li>
+            <li><span class="footer__dash">-</span><a href="#como-entrenamos">Cómo entrenamos</a></li>
+            <li><span class="footer__dash">-</span><a href="#cursos">Cursos</a></li>
+            <li><span class="footer__dash">-</span><a href="#circuitos">Circuitos y categorías</a></li>
+            <li><span class="footer__dash">-</span><a href="#testimonios">Testimonios</a></li>
+            <li><span class="footer__dash">-</span><a href="#estadisticas">Estadísticas</a></li>
+          </ul>
+        </div>
+ 
+        <!-- Contacto -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Contacto</h3>
+          <ul class="footer__list">
+            <li>
+              <span class="footer__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6.6 3.2h2.7l1.4 3.6-1.8 1.4a10.6 10.6 0 0 0 5 5l1.4-1.8 3.6 1.4v2.7a1.9 1.9 0 0 1-2 1.9C9.8 16.9 4.1 11.2 3.6 6a1.9 1.9 0 0 1 1.9-2Z"/>
+                </svg>
+              </span>
+              <a href="tel:01145458596">011 45458596</a>
+            </li>
+            <li>
+              <span class="footer__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-7-7.4-7-12a7 7 0 1 1 14 0c0 4.6-7 12-7 12Z"/>
+                  <circle cx="12" cy="9" r="2.3"/>
+                </svg>
+              </span>
+              <span class="footer__text">Colegiales, CABA</span>
+            </li>
+            <li>
+              <span class="footer__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2.2"/>
+                  <path d="M4 7.2 12 13l8-5.8"/>
+                </svg>
+              </span>
+              <a href="mailto:apex@gmail.com">apex@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+ 
+        <!-- Redes sociales -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Redes sociales</h3>
+          <ul class="footer__list">
+            <li>
+              <span class="footer__icon footer__icon--badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="5"/>
+                  <circle cx="12" cy="12" r="3.6"/>
+                  <circle cx="16.3" cy="7.7" r="0.55" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+              <a href="#" target="_blank" rel="noopener">@ApexSimRacing</a>
+            </li>
+            <li>
+              <span class="footer__icon footer__icon--badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                  <path d="M13.6 8.4h-1.3c-.6 0-.9.3-.9.9v1.3h2.2l-.3 2h-1.9V19h-2.1v-6.4H7.6v-2h1.7V9.1c0-1.7 1-2.9 2.8-2.9h1.5v2.2Z"/>
+                </svg>
+              </span>
+              <a href="#" target="_blank" rel="noopener">Apex Sim Racing</a>
+            </li>
+          </ul>
+        </div>
+ 
+      </div>
+    </div>
+ 
+    <div class="footer__bottom">
+      <p class="footer__copyright">© <span id="footer-year">2026</span> Apex Sim-Racing Academy</p>
+    </div>
+ 
+  </div>
+</footer>
+
+ 
+<script src="script.js"></script>
+</body>
+</html>
